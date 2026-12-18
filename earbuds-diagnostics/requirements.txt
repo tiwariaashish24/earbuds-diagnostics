@@ -1,0 +1,8 @@
+bleak>=0.22
+numpy>=1.26
+scipy>=1.11
+sounddevice>=0.4.6
+soundfile>=0.12
+matplotlib>=3.8
+pywin32>=306
+pytest>=8.0
